@@ -119,7 +119,11 @@
         "documentation": null,
         "functional_group": "REF",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -131,12 +135,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Aug 14 10:26:53 2025",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "al1l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "AL1L0:REF",
         "stand": "L0S05",
@@ -405,7 +413,12 @@
         "documentation": null,
         "functional_group": "Attenuator",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -417,12 +430,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 18:55:50 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "at1l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "SATT:FEE1:320",
         "stand": "L0S05",
@@ -547,7 +565,12 @@
         "documentation": null,
         "functional_group": "Attenuator",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -559,12 +582,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:42:21 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "at2l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "AT2L0:XTES",
         "stand": "L0S07",
@@ -652,7 +680,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -664,12 +696,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:42:21 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "bt2l0_pleg_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "BT2L0:PLEG:VGC:01",
         "stand": null,
@@ -2709,7 +2745,12 @@
         "documentation": null,
         "functional_group": "Lens",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -2721,12 +2762,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:43:53 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "DSC",
         "name": "cxi_dsc_tfs",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "CXI:DS1:XFLS",
         "stand": "DSC",
@@ -5532,7 +5578,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -5544,12 +5595,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:23 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "em1l0_gem_vgc10",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "EM1L0:GEM:VGC:10",
         "stand": null,
@@ -5714,7 +5770,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -5726,12 +5787,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:24 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "em2l0_gem_vgc70",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "EM2L0:GEM:VGC:70",
         "stand": null,
@@ -6119,7 +6185,11 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6131,13 +6201,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 18:54:57 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "hx2_ipm",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HX2:SB1:IPM",
@@ -6162,7 +6236,11 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6175,13 +6253,17 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Tue May  5 18:54:20 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "hx2_pim",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HX2:SB1:PIM",
@@ -6219,7 +6301,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:54 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6259,7 +6341,7 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Wed Feb 22 15:44:55 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "hxd_dg2_pim",
@@ -6299,7 +6381,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:55 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6341,7 +6423,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:55 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6383,7 +6465,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:55 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6413,7 +6495,10 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6425,13 +6510,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 19:00:36 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "hxd_mon_valve_1",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HX3:MON:VGC:01",
@@ -6455,7 +6543,10 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6467,13 +6558,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 19:00:51 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "hxd_mon_valve_2",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HX3:MON:VGC:02",
@@ -6529,7 +6623,10 @@
         "engineering_screen": null,
         "functional_group": "Spectrometer",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6541,13 +6638,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 18:09:28 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "X-Ray Tunnel",
         "macros": null,
         "name": "hxrsss",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "STEP:XRT1",
@@ -6854,7 +6954,12 @@
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6866,12 +6971,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:56 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "im1l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM1L0:XTES",
         "stand": "L0S00",
@@ -6890,7 +7000,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -6902,12 +7017,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:56 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "im1l0_xtes_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM1L0:XTES:VGC:01",
         "stand": null,
@@ -7144,7 +7264,12 @@
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -7156,12 +7281,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:57 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im2l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM2L0:XTES",
         "stand": "L0S08",
@@ -7326,7 +7456,11 @@
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -7338,12 +7472,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Sep 19 12:24:17 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im3l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM3L0:PPM",
         "stand": "L0S16",
@@ -7362,7 +7500,11 @@
         "documentation": null,
         "functional_group": "Multimeter",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -7374,12 +7516,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 18:21:24 2026",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": false,
         "location_group": "Front End Enclosure",
         "name": "im3l0_k2700",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM3L0:PPM:SPM:K2700",
         "stand": "L0S16",
@@ -7500,7 +7646,11 @@
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -7512,12 +7662,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:57 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im4l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM4L0:XTES",
         "stand": "L0S21",
@@ -7608,7 +7762,11 @@
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -7620,12 +7778,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Aug 14 10:23:16 2025",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "im5l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "IM5L0:PPM",
         "stand": "L0S05",
@@ -26864,7 +27026,7 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Wed Feb 22 15:45:44 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "mec_yag0_xcs",
@@ -28933,7 +29095,12 @@
         "engineering_screen": null,
         "functional_group": "Mirrors",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -28945,13 +29112,18 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu May 15 15:43:27 2025",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "macros": null,
         "name": "mr1l0_homs",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "pitch_ranges": null,
@@ -28977,7 +29149,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -28989,12 +29166,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:49 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "mr1l0_homs_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "MR1L0:HOMS:VGC:01",
         "stand": null,
@@ -29015,7 +29197,14 @@
         "embedded_screen": null,
         "engineering_screen": null,
         "functional_group": "Mirrors",
-        "input_branches": null,
+        "input_branches": [
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
+        ],
         "ioc_arch": null,
         "ioc_engineer": null,
         "ioc_hutch": null,
@@ -29026,12 +29215,14 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Feb  2 13:08:17 2024",
+        "last_edit": "Fri Dec 11 16:31:18 2026",
         "lightpath": false,
         "location_group": "FEE",
         "macros": null,
         "name": "mr1l1_homs",
-        "output_branches": null,
+        "output_branches": [
+            "L1"
+        ],
         "parent": null,
         "pitch_ranges": null,
         "prefix": "MR1L1:HOMS",
@@ -29042,7 +29233,7 @@
         "x_ranges": null,
         "xgantry_prefix": null,
         "y_ranges": null,
-        "z": -1.0
+        "z": 741.6
     },
     "mr1l3_homs": {
         "_id": "mr1l3_homs",
@@ -29059,7 +29250,10 @@
         "engineering_screen": null,
         "functional_group": "Mirrors",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -29072,13 +29266,12 @@
             "name": "{{name}}",
             "pitch_ranges": "{{pitch_ranges}}"
         },
-        "last_edit": "Wed Feb 22 15:45:49 2023",
+        "last_edit": "Fri Dec 11 16:31:18 2026",
         "lightpath": true,
         "location_group": "XRT",
         "macros": null,
         "name": "mr1l3_homs",
         "output_branches": [
-            "L0",
             "L3"
         ],
         "parent": null,
@@ -29121,7 +29314,9 @@
         "engineering_screen": null,
         "functional_group": "Mirrors",
         "input_branches": [
-            "L0"
+            "L0",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -29134,13 +29329,12 @@
             "name": "{{name}}",
             "pitch_ranges": "{{pitch_ranges}}"
         },
-        "last_edit": "Wed Feb 22 15:45:49 2023",
+        "last_edit": "Fri Dec 11 16:31:18 2026",
         "lightpath": true,
         "location_group": "XRT",
         "macros": null,
         "name": "mr1l4_homs",
         "output_branches": [
-            "L0",
             "L4",
             "L5"
         ],
@@ -29354,7 +29548,11 @@
         "engineering_screen": null,
         "functional_group": "Mirrors",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -29366,13 +29564,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Jun  7 11:41:20 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "macros": null,
         "name": "mr2l0_homs",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "pitch_ranges": null,
@@ -29398,7 +29600,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -29410,12 +29616,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:49 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "mr2l0_homs_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "MR2L0:HOMS:VGC:01",
         "stand": null,
@@ -29434,7 +29644,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -29446,12 +29660,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:49 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "mr2l0_homs_vgc_02",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "MR2L0:HOMS:VGC:02",
         "stand": null,
@@ -30085,7 +30303,10 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -30097,13 +30318,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:50 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "mxt_valve_1",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HXX:MXT:VGC:01",
@@ -30139,7 +30363,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:50 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -30247,7 +30471,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -30259,12 +30488,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:51 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pa1l0_vfs_01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "PA1L0:VFS:01",
         "stand": null,
@@ -30351,7 +30585,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -30363,12 +30602,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:51 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pc1l0_xtes_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "PC1L0:XTES:VGC:01",
         "stand": null,
@@ -30563,7 +30807,12 @@
         "documentation": null,
         "functional_group": "WFS",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -30575,12 +30824,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:51 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pf1l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "PF1L0:WFS",
         "stand": "L0S08",
@@ -31820,7 +32074,12 @@
         "documentation": null,
         "functional_group": "Diagnostic",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -31832,12 +32091,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:54 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "rtdsl0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "RTDSL0",
         "stand": null,
@@ -31929,7 +32193,10 @@
         "documentation": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -31941,12 +32208,15 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:57 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "sh2",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "STPR:XRT1:1:SH2_PPSSUM",
         "stand": null,
@@ -32289,7 +32559,12 @@
         "documentation": null,
         "functional_group": "Slits",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -32301,12 +32576,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:02 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "sl1l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "SL1L0:POWER",
         "stand": null,
@@ -32469,7 +32749,11 @@
         "documentation": null,
         "functional_group": "Slits",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -32481,12 +32765,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Aug 14 10:08:40 2025",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "sl3l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "SL3L0:SCATTER",
         "stand": null,
@@ -32697,7 +32985,12 @@
         "documentation": null,
         "functional_group": "Spectrometer",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -32709,12 +33002,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon May 12 13:45:15 2025",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": false,
         "location_group": "Front End Enclosure",
         "name": "sp1l0",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "SP1L0:DCCM",
         "stand": "L0S09",
@@ -32733,7 +33031,11 @@
         "documentation": null,
         "functional_group": "Spectrometer",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -32745,18 +33047,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Apr 17 16:32:41 2026",
+        "last_edit": "Fri Dec 11 16:28:24 2026",
         "lightpath": false,
         "location_group": "XPP",
         "name": "sp1l2",
         "output_branches": [
-            "L0",
             "L2"
         ],
         "prefix": "SP1L2:LODCM",
         "stand": "L2S01",
         "type": "pcdsdevices.happi.containers.LCLSItem",
-        "z": -1.0
+        "z": 780.294
     },
     "sq1_lamp": {
         "_id": "sq1_lamp",
@@ -32992,7 +33293,11 @@
         "documentation": null,
         "functional_group": "Stopper",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -33005,12 +33310,16 @@
             "name": "{{name}}",
             "out_state": "NOT_IN"
         },
-        "last_edit": "Wed Feb 22 15:46:04 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "st1l0_pps",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "PPS:NEH1:1:ST1L0INSUM",
         "stand": null,
@@ -34346,7 +34655,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34358,12 +34672,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:05 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "tv1l0_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV1L0:VGC:01",
         "stand": null,
@@ -34454,7 +34773,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34466,12 +34790,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:06 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "tv2l0_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV2L0:VGC:01",
         "stand": null,
@@ -34490,7 +34819,12 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34502,12 +34836,17 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:06 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "tv2l0_vgc02",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV2L0:VGC:02",
         "stand": null,
@@ -34562,7 +34901,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34574,12 +34917,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:06 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "tv3l0_vfs01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV3L0:VFS:01",
         "stand": null,
@@ -34598,7 +34945,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34610,12 +34961,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:06 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "H1.1",
         "name": "tv4l0_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV4L0:VGC:01",
         "stand": null,
@@ -34634,7 +34989,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34646,12 +35005,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:06 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "tv5l0_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV5L0:VGC:01",
         "stand": null,
@@ -34670,7 +35033,11 @@
         "documentation": null,
         "functional_group": "Vacuum",
         "input_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34682,12 +35049,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:06 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "tv6l0_vgc01",
         "output_branches": [
-            "L0"
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "TV6L0:VGC:01",
         "stand": null,
@@ -34980,7 +35351,10 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -34992,13 +35366,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:07 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "um6_ipm",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HXX:UM6:IPM",
@@ -35019,7 +35396,10 @@
         "documentation": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -35032,12 +35412,15 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Wed Feb 22 15:46:07 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "um6_pim",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "prefix": "HXX:UM6:PIM",
         "prefix_det": "HXX:UM6:CVV:01:",
@@ -35060,7 +35443,10 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -35072,13 +35458,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:07 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "um6_slits",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HXX:UM6:JAWS",
@@ -35102,7 +35491,10 @@
         "engineering_screen": null,
         "functional_group": "N/A",
         "input_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -35114,13 +35506,16 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:07 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
         "name": "um6_stopper",
         "output_branches": [
-            "L0"
+            "L0",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "HXX:UM6:STP:01",
@@ -36402,15 +36797,14 @@
             "mono_line": "{{mono_line}}",
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:23 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "MON",
         "macros": null,
         "mono_line": "XCS",
         "name": "xcs_lodcm",
         "output_branches": [
-            "L0",
-            "L3"
+            "L0"
         ],
         "parent": null,
         "prefix": "XCS:LODCM",
@@ -37361,7 +37755,12 @@
         "engineering_screen": null,
         "functional_group": "SLITS",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -37373,13 +37772,18 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec  6 15:35:51 2024",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "None",
         "macros": null,
         "name": "xpp_jj_1",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "XPP:USR:JJ1:JAWS",
@@ -37403,7 +37807,12 @@
         "engineering_screen": "None",
         "functional_group": "None",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -37415,13 +37824,18 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec  6 15:35:58 2024",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "None",
         "macros": "None",
         "name": "xpp_jj_2",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": "None",
         "prefix": "XPP:USR:JJ2:JAWS",
@@ -37445,7 +37859,12 @@
         "engineering_screen": null,
         "functional_group": "None",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -37457,13 +37876,18 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec  6 15:36:05 2024",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "None",
         "macros": null,
         "name": "xpp_jj_3",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "XPP:USR:JJ3:JAWS",
@@ -37487,7 +37911,12 @@
         "engineering_screen": null,
         "functional_group": "None",
         "input_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "ioc_arch": null,
         "ioc_engineer": null,
@@ -37499,13 +37928,18 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec  6 15:36:16 2024",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "None",
         "macros": null,
         "name": "xpp_jj_4",
         "output_branches": [
-            "L0"
+            "L0",
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
         ],
         "parent": null,
         "prefix": "XPP:USR:JJ4:JAWS",
@@ -39027,7 +39461,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:59 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -39076,7 +39510,7 @@
                 "HXD"
             ]
         },
-        "last_edit": "Wed Feb 22 15:46:59 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -39123,7 +39557,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:59 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "XRT",
         "macros": null,
@@ -39170,7 +39604,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:47:00 2023",
+        "last_edit": "Fri Dec 11 16:11:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
