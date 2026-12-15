@@ -135,7 +135,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:19 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "al1l0",
@@ -430,7 +430,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:19 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "at1l0",
@@ -582,7 +582,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:19 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "at2l0",
@@ -696,7 +696,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:19 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "bt2l0_pleg_vgc01",
@@ -2757,7 +2757,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:19 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "DSC",
         "name": "cxi_dsc_tfs",
@@ -5585,7 +5585,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "em1l0_gem_vgc10",
@@ -5777,7 +5777,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "em2l0_gem_vgc70",
@@ -6095,7 +6095,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6135,7 +6135,7 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "hxd_dg2_pim",
@@ -6175,7 +6175,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6217,7 +6217,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6259,7 +6259,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6304,7 +6304,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6352,7 +6352,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -6432,7 +6432,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "X-Ray Tunnel",
         "macros": null,
@@ -6765,7 +6765,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "im1l0",
@@ -6811,7 +6811,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "im1l0_xtes_vgc01",
@@ -7075,7 +7075,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im2l0",
@@ -7266,7 +7266,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im3l0",
@@ -7310,7 +7310,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": false,
         "location_group": "Front End Enclosure",
         "name": "im3l0_k2700",
@@ -7456,7 +7456,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im4l0",
@@ -7572,7 +7572,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "im5l0",
@@ -26820,7 +26820,7 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "mec_yag0_xcs",
@@ -28906,11 +28906,14 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
+        "length": 1,
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "macros": null,
         "name": "mr1l0_homs",
+        "nominal_pitch": 0.0021,
+        "orientation": 0,
         "output_branches": [
             "L0",
             "L1",
@@ -28926,6 +28929,7 @@
         "stand": "L0S12",
         "system": "beam control",
         "type": "pcdsdevices.happi.containers.OffsetMirror",
+        "width": 0.02,
         "x_ranges": null,
         "xgantry_prefix": null,
         "y_ranges": null,
@@ -28960,7 +28964,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "mr1l0_homs_vgc01",
@@ -29009,11 +29013,14 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:29:59 2026",
+        "length": 1,
         "lightpath": false,
         "location_group": "FEE",
         "macros": null,
         "name": "mr1l1_homs",
+        "nominal_pitch": 0.007,
+        "orientation": 0,
         "output_branches": [
             "L1"
         ],
@@ -29024,6 +29031,7 @@
         "stand": null,
         "system": "beam control",
         "type": "pcdsdevices.happi.containers.OffsetMirror",
+        "width": 0.02,
         "x_ranges": null,
         "xgantry_prefix": null,
         "y_ranges": null,
@@ -29060,7 +29068,7 @@
             "name": "{{name}}",
             "pitch_ranges": "{{pitch_ranges}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:29:59 2026",
         "lightpath": true,
         "location_group": "XRT",
         "macros": null,
@@ -29091,7 +29099,11 @@
         "x_ranges": null,
         "xgantry_prefix": null,
         "y_ranges": null,
-        "z": 814.716
+        "z": 814.716,
+        "nominal_pitch": 2.65e-3,
+        "orientation": 0,
+        "length": 1,
+        "width": 0.02
     },
     "mr1l4_homs": {
         "_id": "mr1l4_homs",
@@ -29123,7 +29135,7 @@
             "name": "{{name}}",
             "pitch_ranges": "{{pitch_ranges}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:29:59 2026",
         "lightpath": true,
         "location_group": "XRT",
         "macros": null,
@@ -29163,7 +29175,11 @@
         "x_ranges": null,
         "xgantry_prefix": null,
         "y_ranges": null,
-        "z": 817.116
+        "z": 817.116,
+        "nominal_pitch": 2.75e-3,
+        "orientation": 2,
+        "length": 1,
+        "width": 0.02
     },
     "mr2k2_flat": {
         "_id": "mr2k2_flat",
@@ -29358,11 +29374,14 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
+        "length": 1,
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "macros": null,
         "name": "mr2l0_homs",
+        "nominal_pitch": 0.0021,
+        "orientation": 2,
         "output_branches": [
             "L0",
             "L2",
@@ -29377,6 +29396,7 @@
         "stand": "L0S17",
         "system": "beam control",
         "type": "pcdsdevices.happi.containers.OffsetMirror",
+        "width": 0.02,
         "x_ranges": null,
         "xgantry_prefix": null,
         "y_ranges": null,
@@ -29410,7 +29430,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "mr2l0_homs_vgc01",
@@ -29454,7 +29474,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "mr2l0_homs_vgc_02",
@@ -30112,7 +30132,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -30157,7 +30177,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -30282,7 +30302,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pa1l0_vfs_01",
@@ -30396,7 +30416,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pc1l0_xtes_vgc01",
@@ -30618,7 +30638,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pf1l0",
@@ -31885,7 +31905,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "rtdsl0",
@@ -32002,7 +32022,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "sh2",
@@ -32370,7 +32390,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "sl1l0",
@@ -32559,7 +32579,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "sl3l0",
@@ -32796,7 +32816,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": false,
         "location_group": "Front End Enclosure",
         "name": "sp1l0",
@@ -32841,7 +32861,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": false,
         "location_group": "XPP",
         "name": "sp1l2",
@@ -33104,7 +33124,7 @@
             "name": "{{name}}",
             "out_state": "NOT_IN"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "st1l0_pps",
@@ -34466,7 +34486,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "tv1l0_vgc01",
@@ -34584,7 +34604,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "tv2l0_vgc01",
@@ -34630,7 +34650,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:43 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "tv2l0_vgc02",
@@ -34711,7 +34731,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "tv3l0_vfs01",
@@ -34755,7 +34775,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "H1.1",
         "name": "tv4l0_vgc01",
@@ -34799,7 +34819,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "tv5l0_vgc01",
@@ -34843,7 +34863,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "H1.2",
         "name": "tv6l0_vgc01",
@@ -35160,7 +35180,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -35206,7 +35226,7 @@
             "name": "{{name}}",
             "prefix_det": "{{prefix_det}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "name": "um6_pim",
@@ -35252,7 +35272,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -35300,7 +35320,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -36591,7 +36611,7 @@
             "mono_line": "{{mono_line}}",
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "MON",
         "macros": null,
@@ -39215,7 +39235,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -39264,7 +39284,7 @@
                 "HXD"
             ]
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
@@ -39311,7 +39331,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec 14 14:18:20 2026",
+        "last_edit": "Mon Dec 14 16:21:44 2026",
         "lightpath": true,
         "location_group": "N/A",
         "macros": null,
