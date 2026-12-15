@@ -149,7 +149,7 @@
         "prefix": "AL1L0:REF",
         "stand": "L0S05",
         "type": "pcdsdevices.happi.containers.LCLSItem",
-        "z": 774.634
+        "z": 778.473
     },
     "al1l1": {
         "_id": "al1l1",
@@ -7586,7 +7586,7 @@
         "prefix": "IM5L0:PPM",
         "stand": "L0S05",
         "type": "pcdsdevices.happi.containers.LCLSItem",
-        "z": 774.634
+        "z": 779.053
     },
     "im6k2": {
         "_id": "im6k2",
@@ -30738,7 +30738,13 @@
         "device_class": "pcdsdevices.gbs.GratingBeamSplitterTarget",
         "documentation": null,
         "functional_group": "GBS",
-        "input_branches": null,
+        "input_branches": [
+            "L0",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
+        ],
         "ioc_arch": null,
         "ioc_engineer": null,
         "ioc_hutch": null,
@@ -30750,10 +30756,10 @@
             "name": "{{name}}"
         },
         "last_edit": "Tue Feb 10 07:33:01 2026",
-        "lightpath": false,
+        "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pf2l0",
-        "output_branches": null,
+        "output_branches": ["L2"],
         "prefix": "PF2L0:GBS",
         "stand": "L0S21",
         "type": "pcdsdevices.happi.containers.LCLSItem",
@@ -32593,7 +32599,7 @@
         "prefix": "SL3L0:SCATTER",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LCLSItem",
-        "z": 774.634
+        "z": 778.766
     },
     "sl3l1": {
         "_id": "sl3l1",
@@ -32817,7 +32823,7 @@
             "name": "{{name}}"
         },
         "last_edit": "Mon Dec 14 16:21:43 2026",
-        "lightpath": false,
+        "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "sp1l0",
         "output_branches": [
@@ -32862,7 +32868,7 @@
             "name": "{{name}}"
         },
         "last_edit": "Mon Dec 14 16:21:43 2026",
-        "lightpath": false,
+        "lightpath": true,
         "location_group": "XPP",
         "name": "sp1l2",
         "output_branches": [
